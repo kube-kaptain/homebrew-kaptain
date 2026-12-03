@@ -5,7 +5,7 @@ class KaptainUserScripts < Formula
   homepage "https://github.com/kube-kaptain/kaptain-user-scripts"
   version KAPTAIN_VERSION
   url "https://github.com/kube-kaptain/kaptain-user-scripts/releases/download/#{version}/kaptain-user-scripts-#{version}.zip"
-  sha256 "5a7f491c6d11e045dc5c662cf126fad488848ed96d69c11eb3e3b84ece92994c"
+  sha256 "a50906771e4d9a0b746f9127818d94f4461ca528390e9b33a787091a3841d98d"
   license "MIT"
 
   depends_on "age"
