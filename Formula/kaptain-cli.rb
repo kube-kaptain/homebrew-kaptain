@@ -5,7 +5,7 @@ class KaptainCli < Formula
   homepage "https://github.com/kube-kaptain/kaptain-user-scripts"
   version KAPTAIN_VERSION
   url "https://github.com/kube-kaptain/kaptain-user-scripts/releases/download/#{version}/kaptain-user-scripts-cli-#{version}.zip"
-  sha256 "9b65599b8f10576d94089c3c9d10aeb048ec19ecb438598d397ad062f44cfa0a"
+  sha256 "fc6e76a24556bf81f479d74b382abf55191634a7cad46293871df799a80cef9e"
   license "MIT"
 
   resource "completion-bash" do
